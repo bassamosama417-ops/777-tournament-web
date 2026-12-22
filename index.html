@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legend Dino</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div class="coins">🪙 <b id="coins">–</b></div>
+    <div class="shields">🛡️ <b id="shields">0/3</b></div>
+    <button id="menuBtn" class="round" aria-label="Menu">☰</button>
+  </header>
+
+  <button id="tourBtn" class="trophy" aria-label="Tournament">🏆</button>
+
+  <div class="plaque">
+    <h1>🦖 Legend Dino</h1>
+    <div class="profile">
+      <span class="avatar-box">🦕</span>
+      <div><b id="points">0</b></div>
+    </div>
+  </div>
+
+  <section class="machine">
+    <div class="reels">
+      <div class="reel" id="reel0">☢️</div>
+      <div class="reel" id="reel1">🥷</div>
+      <div class="reel" id="reel2">💰</div>
+    </div>
+    <button id="oddsBtn" class="odds">Odds x1</button>
+    <div class="bar"><i id="energyFill"></i><span>⚡ <b id="energy">–</b></span></div>
+    <p id="result" role="status">Press SPIN to play</p>
+  </section>
+
+  <button id="spinBtn" class="spin">SPIN</button>
+</main>
+
+<dialog id="modal">
+  <h2 id="modalTitle"></h2>
+  <div id="modalBody"></div>
+  <button id="closeBtn" class="chip">Close</button>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
